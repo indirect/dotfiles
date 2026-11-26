@@ -54,14 +54,17 @@ bindkey '^[[B' history-substring-search-down
 HISTORY_SUBSTRING_SEARCH_PREFIXED=true
 HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_FOUND=(bold)
 
+# Completions
 znap fpath _kubectl 'kubectl completion zsh'
 znap fpath _rustup  'rustup completions zsh'
 znap fpath _cargo   'rustup completions zsh cargo'
 znap fpath _atuin   'atuin gen-completions --shell zsh'
 znap fpath _posh    'posh completion zsh'
 znap fpath _rv      'rv shell completions zsh'
-znap fpath _spin    'COMPLETE=zsh spin maintenance generate-completions'
-znap fpath _ohttp   'ohttp completions zsh'
+
+# Optional tool completions
+which spin  2>&1 > /dev/null && znap fpath _spin    'COMPLETE=zsh spin maintenance generate-completions'
+which ohttp 2>&1 > /dev/null && znap fpath _ohttp   'ohttp completions zsh'
 
 comppaths=(
   ~/.zsh/functions
