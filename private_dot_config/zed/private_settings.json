@@ -61,18 +61,23 @@
   },
   "file_types": { "Diff": ["*.jjdescription"] },
   "languages": {
+    "Diff": { "soft_wrap": "editor_width" },
     "HTML+ERB": {
+      "language_servers": ["herb", "ruby-lsp", "..."],
       "formatter": {
         "external": {
           "command": "npx @herb-tools/formatter",
         },
       },
     },
+    "JS+ERB": {
+      "language_servers": ["ruby-lsp", "..."],
+    },
     "JSONC": {
       "format_on_save": "on",
     },
     "Ruby": {
-      "language_servers": ["ruby-lsp", "!rubocop", "!solargraph"],
+      "language_servers": ["ruby-lsp", "rubocop", "!solargraph"],
       "format_on_save": "on",
     },
     "Rust": {
@@ -81,7 +86,9 @@
     "Markdown": {
       "show_edit_predictions": false,
     },
-    "Diff": { "soft_wrap": "editor_width" },
+    "YAML+ERB": {
+      "language_servers": ["ruby-lsp", "..."],
+    },
   },
   "confirm_quit": true,
   "vim": { "use_system_clipboard": "on_yank" },
