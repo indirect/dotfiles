@@ -3,6 +3,7 @@ brew "aria2"
 brew "atuin", restart_service: :changed
 brew "awscli"
 brew "bat"
+brew "cargo-binstall"
 brew "chezmoi"
 brew "dnscontrol"
 brew "dockutil"
