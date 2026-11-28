@@ -105,7 +105,7 @@ branch="$(jj log -r 'closest_bookmark(@)' -T 'bookmarks' --no-graph | cut -d ' '
 branch="${branch%\\*}"
 title="$(jj log -r $branch -T 'description_title' --no-graph)"
 body="$(jj log -r $branch -T 'description_body' --no-graph)"
-gh pr create --head "$branch" --title "$title" --body "$body" && gh pr merge $branch --auto --merge
+gh pr create --head "$branch" --title "$title" --body "$body" && gh pr merge $branch --auto --delete-branch --merge
 """]
 
 # https://pksunkara.com/tech-notes/jujutsu-keeping-a-file-untracked/
