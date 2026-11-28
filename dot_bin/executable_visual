@@ -1,6 +1,6 @@
 #!/bin/bash
 
-if [[ $TERM_PROGRAM != "zed" ]]; then
+if [[ $TERM_PROGRAM == "zed" ]]; then
   exec zed --wait "$@"
 else
   exec mvim --nofork --nomru -c "au VimLeave * \!open -b $__CFBundleIdentifier" "$@"
