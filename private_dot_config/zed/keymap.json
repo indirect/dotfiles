@@ -27,6 +27,34 @@
     },
   },
   {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "ctrl-x =": ["editor::InsertSnippet", { "snippet": "<%= $1 %>" }],
+      "ctrl-x -": ["editor::InsertSnippet", { "snippet": "<% $1 %>" }],
+      "ctrl-x '": ["editor::InsertSnippet", { "snippet": "<%# $1 %>" }],
+      "ctrl-x +": [
+        "editor::InsertSnippet",
+        { "snippet": "<%= ${1:content} %>" },
+      ],
+      "ctrl-x _": [
+        "editor::InsertSnippet",
+        { "snippet": "<% ${1:content} %>" },
+      ],
+      "ctrl-x \"": [
+        "editor::InsertSnippet",
+        { "snippet": "<%# ${1:content} %>" },
+      ],
+      "ctrl-x space": [
+        "editor::InsertSnippet",
+        { "snippet": "<${1:div}>$0</${1:div}>" },
+      ],
+      "ctrl-x enter": [
+        "editor::InsertSnippet",
+        { "language": "html+erb", "name": "HTML tag pair block" },
+      ],
+    },
+  },
+  {
     "context": "Editor && !menu",
     "bindings": {
       "ctrl-cmd-a": [
