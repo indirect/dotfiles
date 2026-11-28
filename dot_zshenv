@@ -17,6 +17,9 @@ path=($HOME/.bin $path)
 # Rust tool bin
 path=($HOME/.cargo/bin $path)
 
+# Wrap cargo with mbx
+path=("/Users/andre/Library/Application Support/mbx/bin" $path)
+
 # Go module files and bin
 export GOPATH=$HOME/.go
 path=($HOME/.go/bin $path)
