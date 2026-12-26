@@ -123,6 +123,7 @@ cask "textmate"
 cask "thaw"
 cask "virtualbuddy"
 cask "visual-studio-code"
+cask "whatcable"
 cask "zed"
 cask "zoom"
 
