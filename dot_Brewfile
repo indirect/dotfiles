@@ -35,7 +35,7 @@ brew "overmind"
 brew "pam-reattach"
 brew "pipx"
 brew "ponysay"
-brew "postgresql@16", restart_service: :changed
+brew "postgresql@19", restart_service: :changed
 brew "prettyping"
 brew "reattach-to-user-namespace"
 brew "redis", restart_service: :changed
