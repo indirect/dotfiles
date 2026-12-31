@@ -1,5 +1,6 @@
 brew "age"
 brew "aria2"
+brew "asimov", restart_service: :changed
 brew "atuin", restart_service: :changed
 brew "awscli"
 brew "bat"
