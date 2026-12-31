@@ -134,4 +134,4 @@ cask "indirect/tap/font-menlo-nerd-font", trusted: true
 cask "indirect/tap/font-sf-mono-nerd-font", trusted: true
 cask "indirect/tap/glance", trusted: true
 
-rust "oyui"
+cargo "oyui"
